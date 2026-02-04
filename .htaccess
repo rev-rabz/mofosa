@@ -1,0 +1,16 @@
+# Redirect HTML pages to PHP versions
+# This ensures old links still work and SEO is maintained
+
+# Redirect index.html to index.php
+RewriteEngine On
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+
+# Redirect specific HTML pages to PHP versions
+RewriteRule ^index\.html$ index.php [R=301,L]
+RewriteRule ^gallery\.html$ gallery.php [R=301,L]
+
+# Optional: Redirect all .html to .php (if you want to convert everything)
+# Uncomment the line below if you want to redirect ALL .html to .php
+# RewriteRule ^(.*)\.html$ $1.php [R=301,L]
+

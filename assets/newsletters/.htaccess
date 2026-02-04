@@ -1,0 +1,16 @@
+# Allow PDF file uploads
+<FilesMatch "\.(pdf)$">
+    Order allow,deny
+    Allow from all
+</FilesMatch>
+
+# Allow file uploads
+<Limit PUT POST>
+    Order allow,deny
+    Allow from all
+</Limit>
+
+# Increase upload size limit (if server allows)
+php_value upload_max_filesize 10M
+php_value post_max_size 10M
+

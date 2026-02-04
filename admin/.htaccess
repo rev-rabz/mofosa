@@ -1,0 +1,19 @@
+# Protect admin directory
+# Uncomment the following lines if you want to add extra security
+
+# Prevent directory listing
+Options -Indexes
+
+# Protect config file
+<Files "config.php">
+    Order allow,deny
+    Deny from all
+</Files>
+
+# Optional: IP restriction (uncomment and add your IP)
+# <Limit GET POST>
+#     order deny,allow
+#     deny from all
+#     allow from YOUR_IP_ADDRESS
+# </Limit>
+

@@ -1,0 +1,34 @@
+# PHP
+*.log
+*.cache
+*.tmp
+
+# Configuration files (may contain sensitive data)
+admin/config.php
+config.php
+*.env
+.env.local
+
+# Uploads and user-generated content
+assets/uploads/*
+!assets/uploads/.gitkeep
+
+# Archives
+*.zip
+*.tar
+*.tar.gz
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# XAMPP specific
+htdocs/.htaccess.local
